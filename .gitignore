@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Production build
+frontend/build/
+
+# Database
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
